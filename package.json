@@ -4,21 +4,26 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider next build",
     "start": "next start"
   },
   "dependencies": {
-    "@zeit/next-css": "^1.0.1",
     "autoprefixer": "^10.1.0",
     "contentful": "^8.1.5",
-    "next": "10.0.4",
+    "next": "12.3.7",
     "postcss": "^8.2.1",
-    "react": "17.0.1",
-    "react-dom": "17.0.1",
-    "react-icons": "^4.1.0"
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-icons": "^4.1.0",
+    "sharp": "0.33.5"
   },
   "devDependencies": {
     "postcss-cli": "^8.3.1",
-    "tailwindcss": "^2.0.2"
+    "tailwindcss": "3.4.17"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.4.31"
+    }
   }
 }
