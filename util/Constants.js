@@ -1,3 +1,3 @@
 export default {
-  contactEmail: 'harry182894@gmail.com',  
+  contactEmail: 'harry.muir.camacho@gmail.com',  
 };

@@ -27,7 +27,7 @@ const HomePage = ({ portfolio }) => {
           />
         </div>
       </div>
-      <Footer position="absolute" />
+      <Footer />
     </>
   )
 };
